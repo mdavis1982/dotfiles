@@ -17,6 +17,7 @@ brew 'uv'
 # CLI
 cask 'claude-code@latest'
 cask 'codex'
+brew 'go'
 brew 'neovim'
 
 # Apps
@@ -25,7 +26,6 @@ cask 'figma'
 cask 'ghostty'
 cask 'godot'
 cask 'herd'
-cask 'phpstorm'
 cask 'sf-symbols'
 cask 'tableplus'
 cask 'tinkerwell'

@@ -15,6 +15,7 @@ brew 'yt-dlp'
 # Apps
 cask 'ik-product-manager'
 cask 'qlab'
+cask 'sound-studio'
 
 # Mac App Store
 mas 'Logic Pro', id: 634148309

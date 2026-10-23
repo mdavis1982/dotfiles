@@ -14,8 +14,8 @@
 brew 'mas'
 
 # Apps
+cask 'alfred'
 cask 'chatgpt'
-cask 'discord'
 cask 'dropbox'
 cask 'google-chrome'
 cask 'rocket'
