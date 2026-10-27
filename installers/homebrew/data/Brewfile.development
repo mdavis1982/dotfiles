@@ -28,6 +28,7 @@ cask 'godot'
 cask 'herd'
 cask 'sf-symbols'
 cask 'tableplus'
+cask 'tailscale-app'
 cask 'tinkerwell'
 cask 'visual-studio-code'
 
