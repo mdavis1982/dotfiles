@@ -1,11 +1,10 @@
-#
 # Core
 # -----------------------------------------------------------------
 # This Brewfile contains things that are installed on all machines.
 # -----------------------------------------------------------------
 
 # Taps
-# No additional taps required.
+tap 'destucr/tap', trusted: true           # For KeyPause
 
 # Fonts
 # - No global fonts required.
@@ -18,6 +17,7 @@ cask 'alfred'
 cask 'chatgpt'
 cask 'dropbox'
 cask 'google-chrome'
+cask 'keypause'
 cask 'rocket'
 cask 'slack'
 cask 'telegram'
