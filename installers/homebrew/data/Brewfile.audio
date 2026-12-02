@@ -17,5 +17,5 @@ cask 'qlab'
 cask 'sound-studio'
 
 # Mac App Store
-mas 'Logic Pro', id: 634148309
-mas 'MainStage', id: 634159523
+mas 'Logic Pro: Make Music', id: 1615087040
+mas 'MainStage: Perform Live', id: 6746637089

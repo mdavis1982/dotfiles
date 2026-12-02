@@ -23,6 +23,6 @@ cask 'slack'
 cask 'telegram'
 
 # Mac App Store
-mas 'Keynote', id: 361285480
-mas 'Numbers', id: 361304891
-mas 'Pages', id: 361309726
+mas 'Keynote: Design Presentations', id: 361285480
+mas 'Numbers: Make Spreadsheets', id: 361304891
+mas 'Pages: Create Documents', id: 361309726
