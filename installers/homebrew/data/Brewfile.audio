@@ -9,7 +9,6 @@
 
 # CLI
 brew 'ffmpeg'
-brew 'sox'
 brew 'yt-dlp'
 
 # Apps
