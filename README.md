@@ -13,7 +13,7 @@ A single command to go from a fresh Mac to a fully configured development machin
 - **Modular Brewfiles** - pick only what you need: dev tools, audio production, video editing, electronics, 3D printing, or games
 - **Custom ZSH theme** - the [Lick](#lick-theme) prompt with git status at a glance
 - **Claude Code configuration** - settings, a [custom statusline](#statusline), [MCP servers](#mcp-servers) with secret management, and skills.
-- **Three Terminal themes** - Carbon, Palenight, and Tokyo Night. Choose your favourite.
+- **Four Terminal themes** - Carbon, Catppuccin Mocha, Palenight, and Tokyo Night. Choose your favourite.
 - **Hardware-aware** - optional installs for Elgato, Logitech, and Røde gear
 
 ---
@@ -25,6 +25,7 @@ dotfiles/
 ├── bootstrap/
 │   └── Terminal/                    # macOS Terminal.app themes
 │       ├── Carbon.terminal
+│       ├── Catppuccin Mocha.terminal
 │       ├── Palenight.terminal
 │       └── Tokyo Night.terminal
 ├── installers/
@@ -215,11 +216,12 @@ Add your own servers by editing `mcp.json`.
 ---
 
 ## Terminal Themes
-Three themes for macOS Terminal.app, bundled in `bootstrap/Terminal/`:
+Four themes for macOS Terminal.app, bundled in `bootstrap/Terminal/`:
 
 | Theme | Description |
 |-------|-------------|
 | Carbon | Dark with warm tones |
+| Catppuccin Mocha | Pastel dark theme, matched to Ghostty's built-in palette (sRGB) |
 | Palenight | Material Design inspired |
 | Tokyo Night | Cool blue palette |
 
