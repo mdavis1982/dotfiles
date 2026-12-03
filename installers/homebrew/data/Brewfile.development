@@ -17,7 +17,6 @@ brew 'uv'
 # CLI
 cask 'claude-code@latest'
 cask 'codex'
-brew 'go'
 brew 'neovim'
 
 # Apps
